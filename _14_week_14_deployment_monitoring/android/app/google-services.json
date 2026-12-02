@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545816378719",
+    "project_id": "week14-catatan-beta",
+    "storage_bucket": "week14-catatan-beta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545816378719:android:eafd7f0d45223b7e3b0aea",
+        "android_client_info": {
+          "package_name": "com.example.u_14_week_14_deployment_monitoring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFgOgWRxDhUG11wO04-5aWddU1h_ET2RM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
