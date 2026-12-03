@@ -16,7 +16,7 @@ klaim di bawah bisa ditelusuri ke perintah, berkas bukti, atau log di
 | --- | --- |
 | Aplikasi | Catatan — `week_14_deployment_monitoring` |
 | Versi / build | **1.1.0+3** |
-| Commit kandidat | `7ab99e7` |
+| Commit kandidat | `1a57cf1` (tag `v1.1.0`) |
 | Firebase project | `week14-catatan-beta` (dibuat 3 Des 2026) |
 | Firebase App ID | `1:545816378719:android:eafd7f0d45223b7e3b0aea` |
 | GA4 property | `week14-catatan-beta` (ID `566762407`, account `418118494`) |
@@ -69,6 +69,10 @@ Tiga test baru ada di `test/beta_feedback_test.dart`:
 Hash APK di atas identik dengan nama berkas yang dibuat App Distribution
 (`binaries/3f077d28.../app.apk`), sehingga build yang diuji benar-benar build
 yang didistribusikan — bukan build lain yang kebetulan mirip.
+
+APK dibangun dari isi working tree yang kemudian di-commit sebagai `1a57cf1`.
+Perubahan setelah commit itu hanya dokumentasi, jadi kode yang dirilis dan kode
+di tag `v1.1.0` identik.
 
 ### Signing
 
