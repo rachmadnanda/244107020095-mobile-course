@@ -59,6 +59,35 @@ Tiga test baru ada di `test/beta_feedback_test.dart`:
 2. Tidak ada kolom teks bebas di dialog (jaminan privasi).
 3. Gagal kirim menampilkan pesan dan dialog tetap terbuka.
 
+### CI pada commit kandidat
+
+Pipeline `.github/workflows/flutter-ci.yml` sudah diarahkan ke folder Week 14
+dan ditambah langkah `sha256sum`.
+
+| Run | Commit | Hasil | Durasi |
+| --- | --- | --- | --- |
+| [#47029036597](https://github.com/rachmadnanda/244107020095-mobile-course/actions/runs/47029036597) | `7ab99e7` (bootstrap) | ✅ success | — |
+| [#47053843507](https://github.com/rachmadnanda/244107020095-mobile-course/actions/runs/47053843507) | `129be10` (rilis + laporan) | ✅ success | 5m 29s |
+
+Seluruh 11 langkah pada run terakhir hijau, termasuk langkah baru
+**Catat checksum artefak**:
+
+| # | Langkah | Status |
+| --- | --- | --- |
+| 1–3 | Set up job, Checkout, Siapkan Flutter | ✅ |
+| 4 | Ambil dependensi | ✅ |
+| 5 | Periksa format | ✅ |
+| 6 | Analisis statis | ✅ |
+| 7 | Jalankan test | ✅ |
+| 8 | Build APK | ✅ |
+| 9 | Build App Bundle | ✅ |
+| 10 | Catat checksum artefak | ✅ |
+| 11 | Unggah artefak | ✅ |
+
+CI berjalan dengan Flutter 3.50.1 dan **tanpa** `key.properties`, sehingga
+memakai jalur fallback debug signing. Artefak CI karenanya hanya untuk
+pemeriksaan, bukan untuk didistribusikan.
+
 ### Artefak
 
 | Artefak | Ukuran | SHA-256 |

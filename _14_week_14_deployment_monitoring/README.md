@@ -6,11 +6,12 @@ terbatas dan memantau hasilnya**: kandidat rilis bertanda tangan, distribusi ke
 penguji, lalu Crashlytics dan Analytics untuk membaca sinyal setelah rilis.
 
 > **Status verifikasi (3 Desember 2026):**
-> versi `1.1.0+3` dari commit `7ab99e7` berhasil dibangun, ditandatangani
-> dengan upload keystore, dan didistribusikan lewat Firebase App Distribution
-> (release `2j7gfhul2oojg`). Telemetri terverifikasi dari perangkat:
-> event `beta_feedback_sent` diterima server (HTTP 204) dan Crashlytics
-> menerima laporan crash (`app: activated`).
+> versi `1.1.0+3` dari commit `1a57cf1` (tag `v1.1.0`) berhasil dibangun,
+> ditandatangani dengan upload keystore, dan didistribusikan lewat Firebase App
+> Distribution (release `2j7gfhul2oojg`). Telemetri terverifikasi dari
+> perangkat: event `beta_feedback_sent` diterima server (HTTP 204) dan
+> Crashlytics menerima laporan crash (`app: activated`).
+> CI hijau pada commit `129be10` (run `47053843507`).
 > Detail: [`docs/release-report.md`](docs/release-report.md).
 
 ## Pemetaan 6 halaman modul
