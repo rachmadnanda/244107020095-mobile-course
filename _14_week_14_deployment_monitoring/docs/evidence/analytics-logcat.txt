@@ -1,0 +1,8 @@
+12-03 13:28:54.081  1013  6869 V FA-SVC  : Network upload successful with code, uploadAttempted: 204, true
+12-03 13:28:54.088  1013  6869 V FA-SVC  : Successful upload. Got network response. code, size: 204, 0
+12-03 13:29:38.051  1013  7153 V FA-SVC  : Logging event: origin=app,name=beta_feedback_sent,params=Bundle[{rating=4, screen_name=settings, ga_event_origin(_o)=app, ga_screen_class(_sc)=MainActivity, ga_screen_id(_si)=-9087219328275716014}]
+12-03 13:29:38.568  1013  7153 V FA-SVC  :       name: beta_feedback_sent
+12-03 13:29:38.568  1013  7153 V FA-SVC  :         name: rating
+12-03 13:29:38.568  1013  7153 V FA-SVC  :         name: screen_name
+12-03 13:29:39.030  1013  7153 V FA-SVC  : Network upload successful with code, uploadAttempted: 204, true
+12-03 13:29:39.031  1013  7153 V FA-SVC  : Successful upload. Got network response. code, size: 204, 0

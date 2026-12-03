@@ -288,24 +288,44 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
                 ),
                 onTap: _printPerformanceSummary,
               ),
-              if (crashTestEnabled) ...[
-                ListTile(
-                  leading: const Icon(Icons.bug_report_outlined),
-                  title: const Text('Kirim error non-fatal uji'),
-                  subtitle: const Text(
-                    'Verifikasi Crashlytics menerima laporan',
-                  ),
-                  onTap: _sendTestNonFatal,
+            ],
+            // Uji crash sengaja berada di luar blok `!kReleaseMode`: tujuannya
+            // justru menguji build **release** yang dikirim ke penguji. Blok
+            // ini tetap terkunci di balik flag build, jadi APK yang dibagikan
+            // tanpa `--dart-define=ENABLE_CRASH_TEST=true` tidak punya tombol
+            // untuk sengaja mematikan aplikasi.
+            if (crashTestEnabled) ...[
+              const Divider(),
+              const Padding(
+                padding: EdgeInsets.fromLTRB(16, 16, 16, 4),
+                child: Text(
+                  'Uji monitoring (build uji)',
+                  style: TextStyle(fontWeight: FontWeight.bold),
                 ),
-                ListTile(
-                  leading: const Icon(Icons.dangerous_outlined),
-                  title: const Text('Picu crash fatal uji'),
-                  subtitle: const Text(
-                    'Aplikasi berhenti. Hanya untuk perangkat uji',
-                  ),
-                  onTap: _triggerTestFatal,
+              ),
+              const Padding(
+                padding: EdgeInsets.fromLTRB(16, 0, 16, 8),
+                child: Text(
+                  'Hanya muncul bila build dibuat dengan '
+                  '--dart-define=ENABLE_CRASH_TEST=true. Jangan dipakai di '
+                  'perangkat berisi data penting.',
+                  style: TextStyle(fontSize: 12),
                 ),
-              ],
+              ),
+              ListTile(
+                leading: const Icon(Icons.bug_report_outlined),
+                title: const Text('Kirim error non-fatal uji'),
+                subtitle: const Text('Verifikasi Crashlytics menerima laporan'),
+                onTap: _sendTestNonFatal,
+              ),
+              ListTile(
+                leading: const Icon(Icons.dangerous_outlined),
+                title: const Text('Picu crash fatal uji'),
+                subtitle: const Text(
+                  'Aplikasi berhenti. Hanya untuk perangkat uji',
+                ),
+                onTap: _triggerTestFatal,
+              ),
             ],
           ],
         ),

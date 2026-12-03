@@ -1,0 +1,5 @@
+12-03 13:12:21.222  5530  5530 E AndroidRuntime: FATAL EXCEPTION: main
+12-03 13:12:21.222  5530  5530 E AndroidRuntime: io.flutter.plugins.firebase.crashlytics.FirebaseCrashlyticsTestCrash: This is a test crash caused by calling .crash() in Dart.
+12-03 13:12:22.466  6037  6037 I FirebaseCrashlytics: Initializing Firebase Crashlytics 21.1.0 for com.example.u_14_week_14_deployment_monitoring
+12-03 13:12:22.520  6037  6054 I FirebaseCrashlytics: Saved version control info
+12-03 13:12:22.537  6037  6052 I TRuntime.CctTransportBackend: Making request to: https://crashlyticsreports-pa.googleapis.com/v1/firelog/legacy/batchlog
